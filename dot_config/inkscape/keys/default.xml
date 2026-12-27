@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<keys
+   name="User Shortcuts">
+  <bind
+     gaction="win.tool-switch('Booleans')"
+     keys="backslash" />
+  <bind
+     gaction="win.tool-switch('Pen')"
+     keys="r" />
+  <bind
+     gaction="win.tool-switch('Select')"
+     keys="s" />
+  <bind
+     gaction="win.canvas-zoom-out"
+     keys="2" />
+  <bind
+     gaction="win.canvas-zoom-1-1"
+     keys="plus" />
+  <bind
+     gaction="app.delete"
+     keys="x" />
+  <bind
+     gaction="win.canvas-zoom-1-2"
+     keys="minus" />
+  <bind
+     gaction="win.canvas-zoom-in"
+     keys="1" />
+</keys>
